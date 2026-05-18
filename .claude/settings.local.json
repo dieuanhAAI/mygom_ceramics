@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(uv venv *)",
+      "Bash(uv pip *)",
+      "Bash(.venv/bin/python *)",
+      "Bash(.venv/bin/dev-team *)"
+    ]
+  }
+}
