@@ -1,0 +1,9 @@
+node_modules
+.next
+.env*
+*.db
+prisma/migrations
+.git
+.gitignore
+README.md
+DEPLOYMENT.md
